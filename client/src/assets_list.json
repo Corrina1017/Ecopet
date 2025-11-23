@@ -1,0 +1,2634 @@
+[
+  {
+    "id": "bed",
+    "name": "bed",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/bed.glb",
+    "scale": 1
+  },
+  {
+    "id": "bed_floor",
+    "name": "bed_floor",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/bed_floor.glb",
+    "scale": 1
+  },
+  {
+    "id": "bridge_center_stone",
+    "name": "bridge_center_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/bridge_center_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_center_stoneRound",
+    "name": "bridge_center_stoneRound",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/bridge_center_stoneRound.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_center_wood",
+    "name": "bridge_center_wood",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/bridge_center_wood.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_center_woodRound",
+    "name": "bridge_center_woodRound",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/bridge_center_woodRound.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_side_stone",
+    "name": "bridge_side_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/bridge_side_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_side_stoneRound",
+    "name": "bridge_side_stoneRound",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/bridge_side_stoneRound.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_side_wood",
+    "name": "bridge_side_wood",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/bridge_side_wood.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_side_woodRound",
+    "name": "bridge_side_woodRound",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/bridge_side_woodRound.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_stone",
+    "name": "bridge_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/bridge_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_stoneNarrow",
+    "name": "bridge_stoneNarrow",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/bridge_stoneNarrow.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_stoneRound",
+    "name": "bridge_stoneRound",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/bridge_stoneRound.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_stoneRoundNarrow",
+    "name": "bridge_stoneRoundNarrow",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/bridge_stoneRoundNarrow.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_wood",
+    "name": "bridge_wood",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/bridge_wood.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_woodNarrow",
+    "name": "bridge_woodNarrow",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/bridge_woodNarrow.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_woodRound",
+    "name": "bridge_woodRound",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/bridge_woodRound.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "bridge_woodRoundNarrow",
+    "name": "bridge_woodRoundNarrow",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/bridge_woodRoundNarrow.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cactus_short",
+    "name": "cactus_short",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/cactus_short.glb",
+    "scale": 1
+  },
+  {
+    "id": "cactus_tall",
+    "name": "cactus_tall",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/cactus_tall.glb",
+    "scale": 1
+  },
+  {
+    "id": "campfire_bricks",
+    "name": "campfire_bricks",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/campfire_bricks.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "campfire_logs",
+    "name": "campfire_logs",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/campfire_logs.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "campfire_planks",
+    "name": "campfire_planks",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/campfire_planks.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "campfire_stones",
+    "name": "campfire_stones",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/campfire_stones.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "canoe",
+    "name": "canoe",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/canoe.glb",
+    "scale": 1
+  },
+  {
+    "id": "canoe_paddle",
+    "name": "canoe_paddle",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/canoe_paddle.glb",
+    "scale": 1
+  },
+  {
+    "id": "cliff_blockCave_rock",
+    "name": "cliff_blockCave_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_blockCave_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_blockCave_stone",
+    "name": "cliff_blockCave_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_blockCave_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_blockDiagonal_rock",
+    "name": "cliff_blockDiagonal_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_blockDiagonal_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_blockDiagonal_stone",
+    "name": "cliff_blockDiagonal_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_blockDiagonal_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_blockHalf_rock",
+    "name": "cliff_blockHalf_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_blockHalf_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_blockHalf_stone",
+    "name": "cliff_blockHalf_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_blockHalf_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_blockQuarter_rock",
+    "name": "cliff_blockQuarter_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_blockQuarter_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_blockQuarter_stone",
+    "name": "cliff_blockQuarter_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_blockQuarter_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_blockSlopeHalfWalls_rock",
+    "name": "cliff_blockSlopeHalfWalls_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_blockSlopeHalfWalls_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_blockSlopeHalfWalls_stone",
+    "name": "cliff_blockSlopeHalfWalls_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_blockSlopeHalfWalls_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_blockSlopeWalls_rock",
+    "name": "cliff_blockSlopeWalls_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_blockSlopeWalls_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_blockSlopeWalls_stone",
+    "name": "cliff_blockSlopeWalls_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_blockSlopeWalls_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_blockSlope_rock",
+    "name": "cliff_blockSlope_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_blockSlope_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_blockSlope_stone",
+    "name": "cliff_blockSlope_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_blockSlope_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_block_rock",
+    "name": "cliff_block_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_block_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_block_stone",
+    "name": "cliff_block_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_block_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_cave_rock",
+    "name": "cliff_cave_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_cave_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_cave_stone",
+    "name": "cliff_cave_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_cave_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_cornerInnerLarge_rock",
+    "name": "cliff_cornerInnerLarge_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_cornerInnerLarge_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_cornerInnerLarge_stone",
+    "name": "cliff_cornerInnerLarge_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_cornerInnerLarge_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_cornerInnerTop_rock",
+    "name": "cliff_cornerInnerTop_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_cornerInnerTop_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_cornerInnerTop_stone",
+    "name": "cliff_cornerInnerTop_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_cornerInnerTop_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_cornerInner_rock",
+    "name": "cliff_cornerInner_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_cornerInner_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_cornerInner_stone",
+    "name": "cliff_cornerInner_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_cornerInner_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_cornerLarge_rock",
+    "name": "cliff_cornerLarge_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_cornerLarge_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_cornerLarge_stone",
+    "name": "cliff_cornerLarge_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_cornerLarge_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_cornerTop_rock",
+    "name": "cliff_cornerTop_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_cornerTop_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_cornerTop_stone",
+    "name": "cliff_cornerTop_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_cornerTop_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_corner_rock",
+    "name": "cliff_corner_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_corner_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_corner_stone",
+    "name": "cliff_corner_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_corner_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_diagonal_rock",
+    "name": "cliff_diagonal_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_diagonal_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_diagonal_stone",
+    "name": "cliff_diagonal_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_diagonal_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_halfCornerInner_rock",
+    "name": "cliff_halfCornerInner_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_halfCornerInner_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_halfCornerInner_stone",
+    "name": "cliff_halfCornerInner_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_halfCornerInner_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_halfCorner_rock",
+    "name": "cliff_halfCorner_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_halfCorner_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_halfCorner_stone",
+    "name": "cliff_halfCorner_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_halfCorner_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_half_rock",
+    "name": "cliff_half_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_half_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_half_stone",
+    "name": "cliff_half_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_half_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_large_rock",
+    "name": "cliff_large_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_large_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_large_stone",
+    "name": "cliff_large_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_large_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_rock",
+    "name": "cliff_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_stepsCornerInner_rock",
+    "name": "cliff_stepsCornerInner_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_stepsCornerInner_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_stepsCornerInner_stone",
+    "name": "cliff_stepsCornerInner_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_stepsCornerInner_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_stepsCorner_rock",
+    "name": "cliff_stepsCorner_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_stepsCorner_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_stepsCorner_stone",
+    "name": "cliff_stepsCorner_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_stepsCorner_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_steps_rock",
+    "name": "cliff_steps_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_steps_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_steps_stone",
+    "name": "cliff_steps_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_steps_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_stone",
+    "name": "cliff_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_topDiagonal_rock",
+    "name": "cliff_topDiagonal_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_topDiagonal_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_topDiagonal_stone",
+    "name": "cliff_topDiagonal_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_topDiagonal_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_top_rock",
+    "name": "cliff_top_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_top_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_top_stone",
+    "name": "cliff_top_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_top_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_waterfallTop_rock",
+    "name": "cliff_waterfallTop_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_waterfallTop_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_waterfallTop_stone",
+    "name": "cliff_waterfallTop_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_waterfallTop_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_waterfall_rock",
+    "name": "cliff_waterfall_rock",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_waterfall_rock.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "cliff_waterfall_stone",
+    "name": "cliff_waterfall_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/cliff_waterfall_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "crops_bambooStageA",
+    "name": "crops_bambooStageA",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_bambooStageA.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_bambooStageB",
+    "name": "crops_bambooStageB",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_bambooStageB.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_cornStageA",
+    "name": "crops_cornStageA",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_cornStageA.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_cornStageB",
+    "name": "crops_cornStageB",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_cornStageB.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_cornStageC",
+    "name": "crops_cornStageC",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_cornStageC.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_cornStageD",
+    "name": "crops_cornStageD",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_cornStageD.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_dirtDoubleRow",
+    "name": "crops_dirtDoubleRow",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_dirtDoubleRow.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_dirtDoubleRowCorner",
+    "name": "crops_dirtDoubleRowCorner",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_dirtDoubleRowCorner.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_dirtDoubleRowEnd",
+    "name": "crops_dirtDoubleRowEnd",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_dirtDoubleRowEnd.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_dirtRow",
+    "name": "crops_dirtRow",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_dirtRow.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_dirtRowCorner",
+    "name": "crops_dirtRowCorner",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_dirtRowCorner.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_dirtRowEnd",
+    "name": "crops_dirtRowEnd",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_dirtRowEnd.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_dirtSingle",
+    "name": "crops_dirtSingle",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_dirtSingle.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_leafsStageA",
+    "name": "crops_leafsStageA",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_leafsStageA.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_leafsStageB",
+    "name": "crops_leafsStageB",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_leafsStageB.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_wheatStageA",
+    "name": "crops_wheatStageA",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_wheatStageA.glb",
+    "scale": 1
+  },
+  {
+    "id": "crops_wheatStageB",
+    "name": "crops_wheatStageB",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crops_wheatStageB.glb",
+    "scale": 1
+  },
+  {
+    "id": "crop_carrot",
+    "name": "crop_carrot",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crop_carrot.glb",
+    "scale": 1
+  },
+  {
+    "id": "crop_melon",
+    "name": "crop_melon",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crop_melon.glb",
+    "scale": 1
+  },
+  {
+    "id": "crop_pumpkin",
+    "name": "crop_pumpkin",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crop_pumpkin.glb",
+    "scale": 1
+  },
+  {
+    "id": "crop_turnip",
+    "name": "crop_turnip",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/crop_turnip.glb",
+    "scale": 1
+  },
+  {
+    "id": "fence_bend",
+    "name": "fence_bend",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/fence_bend.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "fence_bendCenter",
+    "name": "fence_bendCenter",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/fence_bendCenter.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "fence_corner",
+    "name": "fence_corner",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/fence_corner.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "fence_gate",
+    "name": "fence_gate",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/fence_gate.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "fence_planks",
+    "name": "fence_planks",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/fence_planks.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "fence_planksDouble",
+    "name": "fence_planksDouble",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/fence_planksDouble.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "fence_simple",
+    "name": "fence_simple",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/fence_simple.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "fence_simpleCenter",
+    "name": "fence_simpleCenter",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/fence_simpleCenter.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "fence_simpleDiagonal",
+    "name": "fence_simpleDiagonal",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/fence_simpleDiagonal.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "fence_simpleDiagonalCenter",
+    "name": "fence_simpleDiagonalCenter",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/fence_simpleDiagonalCenter.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "fence_simpleHigh",
+    "name": "fence_simpleHigh",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/fence_simpleHigh.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "fence_simpleLow",
+    "name": "fence_simpleLow",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/fence_simpleLow.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "flower_purpleA",
+    "name": "flower_purpleA",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/flower_purpleA.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "flower_purpleB",
+    "name": "flower_purpleB",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/flower_purpleB.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "flower_purpleC",
+    "name": "flower_purpleC",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/flower_purpleC.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "flower_redA",
+    "name": "flower_redA",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/flower_redA.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "flower_redB",
+    "name": "flower_redB",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/flower_redB.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "flower_redC",
+    "name": "flower_redC",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/flower_redC.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "flower_yellowA",
+    "name": "flower_yellowA",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/flower_yellowA.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "flower_yellowB",
+    "name": "flower_yellowB",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/flower_yellowB.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "flower_yellowC",
+    "name": "flower_yellowC",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/flower_yellowC.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "grass",
+    "name": "grass",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/grass.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "grass_large",
+    "name": "grass_large",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/grass_large.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "grass_leafs",
+    "name": "grass_leafs",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/grass_leafs.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "grass_leafsLarge",
+    "name": "grass_leafsLarge",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/grass_leafsLarge.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "ground_grass",
+    "name": "ground_grass",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/ground_grass.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "ground_pathBend",
+    "name": "ground_pathBend",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_pathBend.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_pathBendBank",
+    "name": "ground_pathBendBank",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_pathBendBank.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_pathCorner",
+    "name": "ground_pathCorner",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_pathCorner.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_pathCornerSmall",
+    "name": "ground_pathCornerSmall",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_pathCornerSmall.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_pathCross",
+    "name": "ground_pathCross",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_pathCross.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_pathEnd",
+    "name": "ground_pathEnd",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_pathEnd.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_pathEndClosed",
+    "name": "ground_pathEndClosed",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_pathEndClosed.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_pathOpen",
+    "name": "ground_pathOpen",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_pathOpen.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_pathRocks",
+    "name": "ground_pathRocks",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_pathRocks.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_pathSide",
+    "name": "ground_pathSide",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_pathSide.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_pathSideOpen",
+    "name": "ground_pathSideOpen",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_pathSideOpen.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_pathSplit",
+    "name": "ground_pathSplit",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_pathSplit.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_pathStraight",
+    "name": "ground_pathStraight",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_pathStraight.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_pathTile",
+    "name": "ground_pathTile",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_pathTile.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_riverBend",
+    "name": "ground_riverBend",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_riverBend.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_riverBendBank",
+    "name": "ground_riverBendBank",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_riverBendBank.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_riverCorner",
+    "name": "ground_riverCorner",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_riverCorner.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_riverCornerSmall",
+    "name": "ground_riverCornerSmall",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_riverCornerSmall.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_riverCross",
+    "name": "ground_riverCross",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_riverCross.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_riverEnd",
+    "name": "ground_riverEnd",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_riverEnd.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_riverEndClosed",
+    "name": "ground_riverEndClosed",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_riverEndClosed.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_riverOpen",
+    "name": "ground_riverOpen",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_riverOpen.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_riverRocks",
+    "name": "ground_riverRocks",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_riverRocks.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_riverSide",
+    "name": "ground_riverSide",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_riverSide.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_riverSideOpen",
+    "name": "ground_riverSideOpen",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_riverSideOpen.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_riverSplit",
+    "name": "ground_riverSplit",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_riverSplit.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_riverStraight",
+    "name": "ground_riverStraight",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_riverStraight.glb",
+    "scale": 1
+  },
+  {
+    "id": "ground_riverTile",
+    "name": "ground_riverTile",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/ground_riverTile.glb",
+    "scale": 1
+  },
+  {
+    "id": "hanging_moss",
+    "name": "hanging_moss",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/hanging_moss.glb",
+    "scale": 1
+  },
+  {
+    "id": "lily_large",
+    "name": "lily_large",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/lily_large.glb",
+    "scale": 1
+  },
+  {
+    "id": "lily_small",
+    "name": "lily_small",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/lily_small.glb",
+    "scale": 1
+  },
+  {
+    "id": "log",
+    "name": "log",
+    "category": "🗿 裝飾",
+    "level": 10,
+    "path": "/assets/models/log.glb",
+    "scale": 1
+  },
+  {
+    "id": "log_large",
+    "name": "log_large",
+    "category": "🗿 裝飾",
+    "level": 10,
+    "path": "/assets/models/log_large.glb",
+    "scale": 1
+  },
+  {
+    "id": "log_stack",
+    "name": "log_stack",
+    "category": "🗿 裝飾",
+    "level": 10,
+    "path": "/assets/models/log_stack.glb",
+    "scale": 1
+  },
+  {
+    "id": "log_stackLarge",
+    "name": "log_stackLarge",
+    "category": "🗿 裝飾",
+    "level": 10,
+    "path": "/assets/models/log_stackLarge.glb",
+    "scale": 1
+  },
+  {
+    "id": "mushroom_red",
+    "name": "mushroom_red",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/mushroom_red.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "mushroom_redGroup",
+    "name": "mushroom_redGroup",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/mushroom_redGroup.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "mushroom_redTall",
+    "name": "mushroom_redTall",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/mushroom_redTall.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "mushroom_tan",
+    "name": "mushroom_tan",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/mushroom_tan.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "mushroom_tanGroup",
+    "name": "mushroom_tanGroup",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/mushroom_tanGroup.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "mushroom_tanTall",
+    "name": "mushroom_tanTall",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/mushroom_tanTall.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "path_stone",
+    "name": "path_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/path_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "path_stoneCircle",
+    "name": "path_stoneCircle",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/path_stoneCircle.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "path_stoneCorner",
+    "name": "path_stoneCorner",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/path_stoneCorner.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "path_stoneEnd",
+    "name": "path_stoneEnd",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/path_stoneEnd.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "path_wood",
+    "name": "path_wood",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/path_wood.glb",
+    "scale": 1
+  },
+  {
+    "id": "path_woodCorner",
+    "name": "path_woodCorner",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/path_woodCorner.glb",
+    "scale": 1
+  },
+  {
+    "id": "path_woodEnd",
+    "name": "path_woodEnd",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/path_woodEnd.glb",
+    "scale": 1
+  },
+  {
+    "id": "plant_bush",
+    "name": "plant_bush",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/plant_bush.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "plant_bushDetailed",
+    "name": "plant_bushDetailed",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/plant_bushDetailed.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "plant_bushLarge",
+    "name": "plant_bushLarge",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/plant_bushLarge.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "plant_bushLargeTriangle",
+    "name": "plant_bushLargeTriangle",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/plant_bushLargeTriangle.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "plant_bushSmall",
+    "name": "plant_bushSmall",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/plant_bushSmall.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "plant_bushTriangle",
+    "name": "plant_bushTriangle",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/plant_bushTriangle.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "plant_flatShort",
+    "name": "plant_flatShort",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/plant_flatShort.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "plant_flatTall",
+    "name": "plant_flatTall",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/plant_flatTall.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "platform_beach",
+    "name": "platform_beach",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/platform_beach.glb",
+    "scale": 1
+  },
+  {
+    "id": "platform_grass",
+    "name": "platform_grass",
+    "category": "🌷 植物",
+    "level": 5,
+    "path": "/assets/models/platform_grass.glb",
+    "scale": 0.8
+  },
+  {
+    "id": "platform_stone",
+    "name": "platform_stone",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/platform_stone.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "pot_large",
+    "name": "pot_large",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/pot_large.glb",
+    "scale": 1
+  },
+  {
+    "id": "pot_small",
+    "name": "pot_small",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/pot_small.glb",
+    "scale": 1
+  },
+  {
+    "id": "rock_largeA",
+    "name": "rock_largeA",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_largeA.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_largeB",
+    "name": "rock_largeB",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_largeB.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_largeC",
+    "name": "rock_largeC",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_largeC.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_largeD",
+    "name": "rock_largeD",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_largeD.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_largeE",
+    "name": "rock_largeE",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_largeE.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_largeF",
+    "name": "rock_largeF",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_largeF.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_smallA",
+    "name": "rock_smallA",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_smallA.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_smallB",
+    "name": "rock_smallB",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_smallB.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_smallC",
+    "name": "rock_smallC",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_smallC.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_smallD",
+    "name": "rock_smallD",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_smallD.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_smallE",
+    "name": "rock_smallE",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_smallE.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_smallF",
+    "name": "rock_smallF",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_smallF.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_smallFlatA",
+    "name": "rock_smallFlatA",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_smallFlatA.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_smallFlatB",
+    "name": "rock_smallFlatB",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_smallFlatB.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_smallFlatC",
+    "name": "rock_smallFlatC",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_smallFlatC.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_smallG",
+    "name": "rock_smallG",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_smallG.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_smallH",
+    "name": "rock_smallH",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_smallH.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_smallI",
+    "name": "rock_smallI",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_smallI.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_smallTopA",
+    "name": "rock_smallTopA",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_smallTopA.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_smallTopB",
+    "name": "rock_smallTopB",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_smallTopB.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_tallA",
+    "name": "rock_tallA",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_tallA.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_tallB",
+    "name": "rock_tallB",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_tallB.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_tallC",
+    "name": "rock_tallC",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_tallC.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_tallD",
+    "name": "rock_tallD",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_tallD.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_tallE",
+    "name": "rock_tallE",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_tallE.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_tallF",
+    "name": "rock_tallF",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_tallF.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_tallG",
+    "name": "rock_tallG",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_tallG.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_tallH",
+    "name": "rock_tallH",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_tallH.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_tallI",
+    "name": "rock_tallI",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_tallI.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "rock_tallJ",
+    "name": "rock_tallJ",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/rock_tallJ.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "sign",
+    "name": "sign",
+    "category": "🗿 裝飾",
+    "level": 10,
+    "path": "/assets/models/sign.glb",
+    "scale": 1
+  },
+  {
+    "id": "statue_block",
+    "name": "statue_block",
+    "category": "🗿 裝飾",
+    "level": 10,
+    "path": "/assets/models/statue_block.glb",
+    "scale": 1
+  },
+  {
+    "id": "statue_column",
+    "name": "statue_column",
+    "category": "🗿 裝飾",
+    "level": 10,
+    "path": "/assets/models/statue_column.glb",
+    "scale": 1
+  },
+  {
+    "id": "statue_columnDamaged",
+    "name": "statue_columnDamaged",
+    "category": "🗿 裝飾",
+    "level": 10,
+    "path": "/assets/models/statue_columnDamaged.glb",
+    "scale": 1
+  },
+  {
+    "id": "statue_head",
+    "name": "statue_head",
+    "category": "🗿 裝飾",
+    "level": 10,
+    "path": "/assets/models/statue_head.glb",
+    "scale": 1
+  },
+  {
+    "id": "statue_obelisk",
+    "name": "statue_obelisk",
+    "category": "🗿 裝飾",
+    "level": 10,
+    "path": "/assets/models/statue_obelisk.glb",
+    "scale": 1
+  },
+  {
+    "id": "statue_ring",
+    "name": "statue_ring",
+    "category": "🗿 裝飾",
+    "level": 10,
+    "path": "/assets/models/statue_ring.glb",
+    "scale": 1
+  },
+  {
+    "id": "stone_largeA",
+    "name": "stone_largeA",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_largeA.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_largeB",
+    "name": "stone_largeB",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_largeB.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_largeC",
+    "name": "stone_largeC",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_largeC.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_largeD",
+    "name": "stone_largeD",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_largeD.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_largeE",
+    "name": "stone_largeE",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_largeE.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_largeF",
+    "name": "stone_largeF",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_largeF.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_smallA",
+    "name": "stone_smallA",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_smallA.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_smallB",
+    "name": "stone_smallB",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_smallB.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_smallC",
+    "name": "stone_smallC",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_smallC.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_smallD",
+    "name": "stone_smallD",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_smallD.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_smallE",
+    "name": "stone_smallE",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_smallE.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_smallF",
+    "name": "stone_smallF",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_smallF.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_smallFlatA",
+    "name": "stone_smallFlatA",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_smallFlatA.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_smallFlatB",
+    "name": "stone_smallFlatB",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_smallFlatB.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_smallFlatC",
+    "name": "stone_smallFlatC",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_smallFlatC.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_smallG",
+    "name": "stone_smallG",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_smallG.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_smallH",
+    "name": "stone_smallH",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_smallH.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_smallI",
+    "name": "stone_smallI",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_smallI.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_smallTopA",
+    "name": "stone_smallTopA",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_smallTopA.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_smallTopB",
+    "name": "stone_smallTopB",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_smallTopB.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_tallA",
+    "name": "stone_tallA",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_tallA.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_tallB",
+    "name": "stone_tallB",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_tallB.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_tallC",
+    "name": "stone_tallC",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_tallC.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_tallD",
+    "name": "stone_tallD",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_tallD.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_tallE",
+    "name": "stone_tallE",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_tallE.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_tallF",
+    "name": "stone_tallF",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_tallF.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_tallG",
+    "name": "stone_tallG",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_tallG.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_tallH",
+    "name": "stone_tallH",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_tallH.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_tallI",
+    "name": "stone_tallI",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_tallI.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stone_tallJ",
+    "name": "stone_tallJ",
+    "category": "🪨 岩石",
+    "level": 2,
+    "path": "/assets/models/stone_tallJ.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "stump_old",
+    "name": "stump_old",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/stump_old.glb",
+    "scale": 1
+  },
+  {
+    "id": "stump_oldTall",
+    "name": "stump_oldTall",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/stump_oldTall.glb",
+    "scale": 1
+  },
+  {
+    "id": "stump_round",
+    "name": "stump_round",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/stump_round.glb",
+    "scale": 1
+  },
+  {
+    "id": "stump_roundDetailed",
+    "name": "stump_roundDetailed",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/stump_roundDetailed.glb",
+    "scale": 1
+  },
+  {
+    "id": "stump_square",
+    "name": "stump_square",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/stump_square.glb",
+    "scale": 1
+  },
+  {
+    "id": "stump_squareDetailed",
+    "name": "stump_squareDetailed",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/stump_squareDetailed.glb",
+    "scale": 1
+  },
+  {
+    "id": "stump_squareDetailedWide",
+    "name": "stump_squareDetailedWide",
+    "category": "📦 其他",
+    "level": 1,
+    "path": "/assets/models/stump_squareDetailedWide.glb",
+    "scale": 1
+  },
+  {
+    "id": "tent_detailedClosed",
+    "name": "tent_detailedClosed",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/tent_detailedClosed.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "tent_detailedOpen",
+    "name": "tent_detailedOpen",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/tent_detailedOpen.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "tent_smallClosed",
+    "name": "tent_smallClosed",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/tent_smallClosed.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "tent_smallOpen",
+    "name": "tent_smallOpen",
+    "category": "⛺ 建築",
+    "level": 8,
+    "path": "/assets/models/tent_smallOpen.glb",
+    "scale": 1.2
+  },
+  {
+    "id": "tree_blocks",
+    "name": "tree_blocks",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_blocks.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_blocks_dark",
+    "name": "tree_blocks_dark",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_blocks_dark.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_blocks_fall",
+    "name": "tree_blocks_fall",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_blocks_fall.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_cone",
+    "name": "tree_cone",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_cone.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_cone_dark",
+    "name": "tree_cone_dark",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_cone_dark.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_cone_fall",
+    "name": "tree_cone_fall",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_cone_fall.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_default",
+    "name": "tree_default",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_default.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_default_dark",
+    "name": "tree_default_dark",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_default_dark.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_default_fall",
+    "name": "tree_default_fall",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_default_fall.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_detailed",
+    "name": "tree_detailed",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_detailed.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_detailed_dark",
+    "name": "tree_detailed_dark",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_detailed_dark.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_detailed_fall",
+    "name": "tree_detailed_fall",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_detailed_fall.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_fat",
+    "name": "tree_fat",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_fat.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_fat_darkh",
+    "name": "tree_fat_darkh",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_fat_darkh.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_fat_fall",
+    "name": "tree_fat_fall",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_fat_fall.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_oak",
+    "name": "tree_oak",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_oak.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_oak_dark",
+    "name": "tree_oak_dark",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_oak_dark.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_oak_fall",
+    "name": "tree_oak_fall",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_oak_fall.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_palm",
+    "name": "tree_palm",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_palm.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_palmBend",
+    "name": "tree_palmBend",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_palmBend.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_palmDetailedShort",
+    "name": "tree_palmDetailedShort",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_palmDetailedShort.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_palmDetailedTall",
+    "name": "tree_palmDetailedTall",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_palmDetailedTall.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_palmShort",
+    "name": "tree_palmShort",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_palmShort.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_palmTall",
+    "name": "tree_palmTall",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_palmTall.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineDefaultA",
+    "name": "tree_pineDefaultA",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineDefaultA.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineDefaultB",
+    "name": "tree_pineDefaultB",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineDefaultB.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineGroundA",
+    "name": "tree_pineGroundA",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineGroundA.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineGroundB",
+    "name": "tree_pineGroundB",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineGroundB.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineRoundA",
+    "name": "tree_pineRoundA",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineRoundA.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineRoundB",
+    "name": "tree_pineRoundB",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineRoundB.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineRoundC",
+    "name": "tree_pineRoundC",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineRoundC.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineRoundD",
+    "name": "tree_pineRoundD",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineRoundD.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineRoundE",
+    "name": "tree_pineRoundE",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineRoundE.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineRoundF",
+    "name": "tree_pineRoundF",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineRoundF.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineSmallA",
+    "name": "tree_pineSmallA",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineSmallA.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineSmallB",
+    "name": "tree_pineSmallB",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineSmallB.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineSmallC",
+    "name": "tree_pineSmallC",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineSmallC.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineSmallD",
+    "name": "tree_pineSmallD",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineSmallD.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineTallA",
+    "name": "tree_pineTallA",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineTallA.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineTallA_detailed",
+    "name": "tree_pineTallA_detailed",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineTallA_detailed.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineTallB",
+    "name": "tree_pineTallB",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineTallB.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineTallB_detailed",
+    "name": "tree_pineTallB_detailed",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineTallB_detailed.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineTallC",
+    "name": "tree_pineTallC",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineTallC.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineTallC_detailed",
+    "name": "tree_pineTallC_detailed",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineTallC_detailed.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineTallD",
+    "name": "tree_pineTallD",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineTallD.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_pineTallD_detailed",
+    "name": "tree_pineTallD_detailed",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_pineTallD_detailed.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_plateau",
+    "name": "tree_plateau",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_plateau.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_plateau_dark",
+    "name": "tree_plateau_dark",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_plateau_dark.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_plateau_fall",
+    "name": "tree_plateau_fall",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_plateau_fall.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_simple",
+    "name": "tree_simple",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_simple.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_simple_dark",
+    "name": "tree_simple_dark",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_simple_dark.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_simple_fall",
+    "name": "tree_simple_fall",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_simple_fall.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_small",
+    "name": "tree_small",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_small.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_small_dark",
+    "name": "tree_small_dark",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_small_dark.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_small_fall",
+    "name": "tree_small_fall",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_small_fall.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_tall",
+    "name": "tree_tall",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_tall.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_tall_dark",
+    "name": "tree_tall_dark",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_tall_dark.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_tall_fall",
+    "name": "tree_tall_fall",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_tall_fall.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_thin",
+    "name": "tree_thin",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_thin.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_thin_dark",
+    "name": "tree_thin_dark",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_thin_dark.glb",
+    "scale": 1.5
+  },
+  {
+    "id": "tree_thin_fall",
+    "name": "tree_thin_fall",
+    "category": "🌲 樹木",
+    "level": 1,
+    "path": "/assets/models/tree_thin_fall.glb",
+    "scale": 1.5
+  }
+]
